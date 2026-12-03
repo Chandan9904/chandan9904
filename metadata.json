@@ -1,0 +1,6 @@
+{
+  "name": "system9904",
+  "description": "Web application starter workspace for system9904.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
